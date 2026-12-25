@@ -48,8 +48,6 @@ A React and TypeScript application prototype using synthetic demonstration data,
 
 **Scope:** This remains a prototype, not a production identity service. It is not approved for real institutional records; rate limiting, token revocation, account recovery, and a full authorization review remain outstanding.
 
-### [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment)
-Technical learning notes covering cloud fundamentals, IAM/RBAC, prompt engineering, and AI compliance.
 
 ---
 
