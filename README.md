@@ -4,7 +4,7 @@
 
 I build practical software across applied AI, accessible technology, and full-stack engineering. I care about reliable implementation: clear data boundaries, testable components, reproducible setup, and honest documentation of what a project does—and does not do.
 
-[Portfolio](https://harshini-portfoliotech.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshini-b-95a08b28b) · [GitHub](https://github.com/Harsha05-17)
+[Portfolio](https://harshini-portfoliotech.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshini-b-95a08b28b) · [GitHub](https://github.com/Harsha05-17)\n\n[![Mindscribe CI](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml) [![Mindscribe CodeQL](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml/badge.svg?branch=main)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml) [![Portfolio CI](https://github.com/Harsha05-17/portfolio/actions/workflows/ci.yml/badge.svg?branch=update)](https://github.com/Harsha05-17/portfolio/actions/workflows/ci.yml) [![Portfolio CodeQL](https://github.com/Harsha05-17/portfolio/actions/workflows/codeql.yml/badge.svg?branch=update)](https://github.com/Harsha05-17/portfolio/actions/workflows/codeql.yml) [![Faculty Module CI](https://github.com/Harsha05-17/faculty_module/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/Harsha05-17/faculty_module/actions/workflows/ci.yml)
 
 ---
 
