@@ -2,46 +2,66 @@
 
 **Applied AI Engineer · AI & Data Science Graduate (2026)**
 
-I build practical software at the intersection of applied AI, accessible technology, and full-stack engineering. My work spans machine-learning experiments, computer-vision prototypes, LLM application concepts, and user-facing products.
+I build practical software across applied AI, accessible technology, and full-stack engineering. I am particularly interested in turning AI concepts into usable, testable applications—with clear privacy boundaries and honest documentation.
 
 [Portfolio](https://harshini-portfoliotech.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshini-b-95a08b28b) · [GitHub](https://github.com/Harsha05-17)
 
 ---
 
-## Engineering interests
+## Current engineering focus
 
-- **Applied AI:** Python, machine learning, deep learning, computer vision
-- **LLM systems:** retrieval-augmented generation (RAG), embeddings, retrieval, evaluation, tool use
-- **Backend engineering:** FastAPI, Flask, REST APIs, Node.js
-- **Frontend engineering:** React, Next.js, TypeScript, JavaScript
-- **Data & infrastructure:** PostgreSQL, MongoDB, SQL, Docker, GitHub Actions
+- Building accessible user workflows with React and TypeScript.
+- Exploring applied AI, computer vision, LLM applications, retrieval, and evaluation.
+- Improving software quality through type-checking, CI, accessibility, and maintainable documentation.
+- Keeping prototypes explicit about data handling, limitations, and what is—and is not—implemented.
 
-I care about engineering fundamentals: reproducible setup, clear interfaces, useful tests, secure defaults, maintainable code, and honest documentation.
+## Featured project
+
+### [Mindscribe — accessible communication prototype](https://github.com/Harsha05-17/Mindscribe)
+
+[![Mindscribe CI](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml)
+
+A browser-based communication prototype focused on accessible phrase selection and message composition.
+
+- Quick-phrase board with editable messages.
+- Browser speech synthesis for reading composed messages aloud.
+- Saved notes stored locally in the current browser.
+- Local image preview with file-size and file-type limits.
+- Automated GitHub Actions build and TypeScript validation.
+
+**Scope and privacy:** this repository does not currently implement EEG decoding, thought recognition, emotion detection, medical analysis, or emergency messaging. Notes remain in browser local storage; they are not encrypted or synchronized.
 
 ## Selected work
 
-| Project | What it demonstrates |
+| Project | Engineering focus |
 |---|---|
-| [Mindscribe](https://github.com/Harsha05-17/Mindscribe) | Early-stage accessible communication prototype with a phrase board, editable messages, browser speech synthesis, local notes, and image preview. No EEG decoding or medical claims. |
 | [Faculty Module](https://github.com/Harsha05-17/faculty_module) | Faculty lifecycle dashboard prototype using Next.js, React, TypeScript, and a minimal Flask API example. |
-| [Verse Hub](https://github.com/Harsha05-17/verse-hub-main) | React and TypeScript application prototype with synthetic demonstration data. |
+| [Verse Hub](https://github.com/Harsha05-17/verse-hub-main) | React and TypeScript application prototype using synthetic demonstration data. |
 | [Portfolio](https://github.com/Harsha05-17/portfolio) | Personal portfolio website and project showcase. |
-| [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment) | Technical learning notes covering cloud fundamentals, IAM/RBAC, prompt engineering, and AI compliance. |
+| [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment) | Learning notes on cloud fundamentals, IAM/RBAC, prompt engineering, and AI compliance. |
+
+## Technical interests
+
+- **Languages:** Python, Java, SQL, JavaScript, TypeScript
+- **Applied AI:** machine learning, deep learning, computer vision, LLM applications, RAG, embeddings, retrieval and evaluation
+- **Backend:** FastAPI, Flask, REST APIs, Node.js
+- **Frontend:** React, Next.js
+- **Data & tooling:** PostgreSQL, MongoDB, Docker, Git, GitHub Actions
 
 ## Engineering principles
 
-- Build for clarity, accessibility, and real user workflows.
-- Keep credentials, personal data, and confidential information out of source control.
-- Prefer automated checks and reproducible development environments.
-- Document limitations and distinguish working features from planned research.
-- Make changes small enough to review and maintain.
+- Prefer reproducible setup, typed interfaces, and automated checks.
+- Design for accessibility and understandable user workflows.
+- Keep credentials, personal data, and confidential work out of public repositories.
+- Document limitations and distinguish implemented functionality from planned work.
+- Make changes reviewable and maintainable.
 
-## Open-source
+## Open source
 
-I am developing a consistent open-source contribution practice in Python, applied AI, accessibility, and developer tooling. I welcome focused issues, documentation improvements, and constructive code review.
+I am building a consistent contribution practice in applied AI, Python, accessibility, and developer tooling. I welcome focused issues, documentation improvements, and constructive code review.
 
-For project-specific setup, status, contribution rules, and security reporting, use the documentation in each repository.
+For setup instructions, contribution guidance, project status, and security reporting, see the documentation in each repository.
 
 ---
 
-*The repositories above are at different maturity levels. Their READMEs describe current implementation and known limitations; not every project is production-ready or independently licensed for reuse.*
+*These projects are at different stages of maturity. Descriptions reflect current implementation; not every project is production-ready or independently licensed for reuse.*
