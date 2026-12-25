@@ -1,61 +1,72 @@
 # Harshini B
 
-**AI & Data Science Graduate (2026) · Applied AI and Software Engineering**
+**Applied AI & Software Engineering | AI & Data Science Graduate, 2026**
 
-I build practical software at the intersection of applied AI, accessible technology, and full-stack development. My focus is on turning ideas into usable applications with clear technical boundaries, reproducible workflows, and responsible data handling.
+I build practical software across applied AI, accessible technology, and full-stack engineering. I care about reliable implementation: clear data boundaries, testable components, reproducible setup, and honest documentation of what a project does—and does not do.
 
 [Portfolio](https://harshini-portfoliotech.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshini-b-95a08b28b) · [GitHub](https://github.com/Harsha05-17)
 
 ---
 
-## Featured project
+## Featured work
 
-### [Mindscribe — privacy-conscious assistive communication prototype](https://github.com/Harsha05-17/Mindscribe)
+### [Mindscribe](https://github.com/Harsha05-17/Mindscribe)
+**Accessible communication prototype · TypeScript · React · Browser APIs**
 
-[![CI](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml)
-[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/Harsha05-17/Mindscribe/blob/main/LICENSE)
+An early-stage browser application exploring user-controlled assistive communication.
 
-Mindscribe is an early-stage browser application exploring accessible, user-controlled communication.
+- Editable phrase-board composition and browser speech synthesis.
+- Local notes with defensive parsing and guarded browser-storage access.
+- Local image preview with MIME-type and file-size validation.
+- 15 Node.js regression tests covering storage, parsing, and image metadata utilities.
+- CI and CodeQL workflows.
 
-- Phrase board with editable message composition.
-- Browser speech synthesis for reading messages aloud.
-- Local note management with guarded browser-storage access and defensive parsing.
-- Local image preview with tested MIME/size validation; no image interpretation or upload.
-- 15 Node.js regression tests across note parsing, storage failure handling, and image metadata validation.
-- TypeScript/build checks, CI, CodeQL analysis, and Dependabot updates.
+[Source code](https://github.com/Harsha05-17/Mindscribe) · [Architecture and data boundaries](https://github.com/Harsha05-17/Mindscribe/blob/main/docs/ARCHITECTURE.md)
 
-**Current scope matters:** Mindscribe does not decode EEG signals or thoughts, detect emotions, provide medical advice, or contact emergency services. Notes are stored in browser `localStorage`; they are not encrypted or synchronised. See the [project README](https://github.com/Harsha05-17/Mindscribe#readme) and [architecture/data-boundary documentation](https://github.com/Harsha05-17/Mindscribe/blob/main/docs/ARCHITECTURE.md) for setup, limitations, tests, and roadmap.
+**Scope and limitations:** This prototype does not decode EEG signals, interpret images, infer emotions, provide medical advice, or contact emergency services. Notes remain in browser localStorage; they are not encrypted or synchronised.
 
-## Selected projects
+### [Personal portfolio](https://github.com/Harsha05-17/portfolio)
+**React · TypeScript · Vite**
 
-| Project | What it demonstrates |
-|---|---|
-| [Faculty Module](https://github.com/Harsha05-17/faculty_module) | Next.js/React faculty lifecycle dashboard prototype with a small Flask API example. |
-| [Verse Hub](https://github.com/Harsha05-17/verse-hub-main) | React and TypeScript application prototype using synthetic demonstration data. |
-| [Portfolio](https://github.com/Harsha05-17/portfolio) | Personal portfolio application built with React, TypeScript, and Vite, with server/database tooling. |
-| [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment) | Technical learning notes covering cloud fundamentals, IAM/RBAC, prompt engineering, and AI compliance. |
+A personal portfolio application presenting my background, projects, and technical interests. The repository includes automated CI and CodeQL checks.
 
-## Technical areas
+### [Faculty Module](https://github.com/Harsha05-17/faculty_module)
+**Next.js · React · Flask**
 
-- **Languages:** Python, Java, SQL, JavaScript, TypeScript
-- **Applied AI:** machine learning, deep learning, computer vision, LLM applications, RAG, embeddings, retrieval, evaluation
-- **Backend:** FastAPI, Flask, REST APIs, Node.js
-- **Frontend:** React, Next.js, Vite
-- **Data and tooling:** PostgreSQL, MongoDB, Docker, Git, GitHub Actions
+A faculty lifecycle dashboard prototype with a small Flask API example. The API currently serves demonstration metrics rather than live institutional records.
 
-## Engineering approach
+### [Verse Hub](https://github.com/Harsha05-17/verse-hub-main)
+**React · TypeScript**
 
-- Build for usability, accessibility, and clear user feedback.
-- Prefer typed interfaces, reproducible setup, and automated checks.
-- Minimise sensitive-data collection and keep secrets out of source control.
-- Document what is implemented, what is experimental, and what remains on the roadmap.
-- Keep changes small enough to review and test.
+A frontend application prototype using synthetic demonstration data. Backend security hardening and automated checks remain active engineering work.
 
-## Open-source interests
-
-I am developing a consistent open-source contribution practice around applied AI, accessibility, Python, and developer tooling. I welcome constructive feedback, reproducible bug reports, and focused contributions.
+### [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment)
+Technical learning notes covering cloud fundamentals, IAM/RBAC, prompt engineering, and AI compliance.
 
 ---
 
-*Project descriptions reflect the repositories' current documented scope. These projects are at different maturity levels; prototypes should not be mistaken for production systems.*
+## Technical toolkit
+
+| Area | Technologies and concepts |
+|---|---|
+| Languages | Python, Java, SQL, JavaScript, TypeScript |
+| Applied AI | Machine learning, deep learning, computer vision, LLM applications, embeddings, RAG, retrieval evaluation |
+| Backend | FastAPI, Flask, REST APIs, Node.js |
+| Frontend | React, Next.js, Vite |
+| Data | PostgreSQL, MongoDB |
+| Engineering tools | Git, GitHub Actions, Docker, automated testing, CodeQL |
+
+## Engineering principles
+
+- **Evidence over claims:** document implemented behaviour, limitations, and test coverage.
+- **Security by default:** keep credentials out of source control and minimise sensitive-data handling.
+- **Maintainability:** favour typed interfaces, small changes, reproducible setup, and useful tests.
+- **Responsible AI:** make data flow, model boundaries, and failure modes understandable.
+
+## Current technical interests
+
+Local-first RAG systems, hybrid retrieval, reranking, evaluation, AI agents, tool calling, and privacy-conscious AI application design.
+
+---
+
+*Project maturity varies. Prototypes and learning repositories are labelled as such and should not be interpreted as production deployments.*
