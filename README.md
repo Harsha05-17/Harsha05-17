@@ -15,17 +15,18 @@ I build practical software across applied AI, accessible technology, and full-st
 ### [Mindscribe](https://github.com/Harsha05-17/Mindscribe)
 **Accessible communication prototype · TypeScript · React · Browser APIs**
 
-An early-stage browser application exploring user-controlled assistive communication.
+An early-stage browser application exploring user-controlled assistive communication, with local speech controls and explicit data boundaries.
 
 - Editable phrase-board composition and browser speech synthesis.
 - Local notes with defensive parsing and guarded browser-storage access.
 - Local image preview with MIME-type and file-size validation.
-- 15 Node.js regression tests covering storage, parsing, and image metadata utilities.
-- CI and CodeQL workflows.
+- Adjustable speech rate and pitch, persisted locally with defensive parsing and safe defaults.
+- 20 Node.js regression tests covering storage, parsing, image metadata, and speech-preference persistence.
+- CI, dependency auditing, and CodeQL workflows.
 
 [Source code](https://github.com/Harsha05-17/Mindscribe) · [Architecture and data boundaries](https://github.com/Harsha05-17/Mindscribe/blob/main/docs/ARCHITECTURE.md)
 
-**Scope and limitations:** This prototype does not decode EEG signals, interpret images, infer emotions, provide medical advice, or contact emergency services. Notes remain in browser localStorage; they are not encrypted or synchronised.
+**Scope and limitations:** This prototype does not decode EEG signals, interpret images, infer emotions, provide medical advice, or contact emergency services. Notes and speech preferences remain in browser localStorage; they are not encrypted or synchronised. Speech synthesis uses the browser/OS voice engine.
 
 ### [Personal portfolio](https://github.com/Harsha05-17/portfolio)
 **React · TypeScript · Vite**
