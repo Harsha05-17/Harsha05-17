@@ -1,68 +1,60 @@
 # Harshini B
 
-**Applied AI Engineer · AI & Data Science Graduate (2026)**
+**AI & Data Science Graduate (2026) · Applied AI and Software Engineering**
 
-I build practical software across applied AI, accessible technology, and full-stack engineering. I am particularly interested in turning AI concepts into usable, testable applications—with clear privacy boundaries and honest documentation.
+I build practical software at the intersection of applied AI, accessible technology, and full-stack development. My focus is on turning ideas into usable applications with clear technical boundaries, reproducible workflows, and responsible data handling.
 
 [Portfolio](https://harshini-portfoliotech.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshini-b-95a08b28b) · [GitHub](https://github.com/Harsha05-17)
 
 ---
 
-## Current engineering focus
-
-- Building accessible user workflows with React and TypeScript.
-- Exploring applied AI, computer vision, LLM applications, retrieval, and evaluation.
-- Improving software quality through type-checking, CI, security analysis, accessibility, and maintainable documentation.
-- Keeping prototypes explicit about data handling, limitations, and what is—and is not—implemented.
-
 ## Featured project
 
-### [Mindscribe — accessible communication prototype](https://github.com/Harsha05-17/Mindscribe)
+### [Mindscribe — privacy-conscious assistive communication prototype](https://github.com/Harsha05-17/Mindscribe)
 
-[![Mindscribe CI](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml)
-[![Mindscribe CodeQL](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml)
+[![CI](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml)
+[![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/Harsha05-17/Mindscribe/blob/main/LICENSE)
 
-A browser-based communication prototype focused on accessible phrase selection and message composition.
+Mindscribe is an early-stage browser application exploring accessible, user-controlled communication.
 
-- Quick-phrase board with editable messages.
-- Browser speech synthesis for reading composed messages.
-- Saved notes stored locally in the current browser, with edit and delete controls.
-- Local image preview with file-size and file-type limits.
-- Automated TypeScript/build CI, scheduled CodeQL analysis, and Dependabot update checks.
+- Phrase board with editable message composition.
+- Browser speech synthesis for reading messages aloud.
+- Local note management with defensive storage parsing and regression tests.
+- Local image preview with file validation; no image interpretation or upload.
+- TypeScript/build checks, automated regression tests, CodeQL analysis, and Dependabot updates.
 
-**Scope and privacy:** this repository does not currently implement EEG decoding, thought recognition, emotion detection, medical analysis, or emergency messaging. Notes remain in browser local storage; they are not encrypted or synchronized. The project has no open-source licence yet because the rights holders' permission has not been confirmed.
+**Current scope matters:** Mindscribe does not decode EEG signals or thoughts, detect emotions, provide medical advice, or contact emergency services. Notes are stored in browser `localStorage`; they are not encrypted or synchronised. See the project README for setup, limitations, and roadmap.
 
-## Selected work
+## Selected projects
 
-| Project | Engineering focus |
+| Project | What it demonstrates |
 |---|---|
-| [Faculty Module](https://github.com/Harsha05-17/faculty_module) | Faculty lifecycle dashboard prototype using Next.js, React, TypeScript, and a minimal Flask API example. |
+| [Faculty Module](https://github.com/Harsha05-17/faculty_module) | Next.js/React faculty lifecycle dashboard prototype with a small Flask API example. |
 | [Verse Hub](https://github.com/Harsha05-17/verse-hub-main) | React and TypeScript application prototype using synthetic demonstration data. |
-| [Portfolio](https://github.com/Harsha05-17/portfolio) | Personal portfolio website and project showcase. |
-| [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment) | Learning notes on cloud fundamentals, IAM/RBAC, prompt engineering, and AI compliance. |
+| [Portfolio](https://github.com/Harsha05-17/portfolio) | Personal portfolio application built with React, TypeScript, and Vite, with server/database tooling. |
+| [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment) | Technical learning notes covering cloud fundamentals, IAM/RBAC, prompt engineering, and AI compliance. |
 
-## Technical interests
+## Technical areas
 
 - **Languages:** Python, Java, SQL, JavaScript, TypeScript
-- **Applied AI:** machine learning, deep learning, computer vision, LLM applications, RAG, embeddings, retrieval and evaluation
+- **Applied AI:** machine learning, deep learning, computer vision, LLM applications, RAG, embeddings, retrieval, evaluation
 - **Backend:** FastAPI, Flask, REST APIs, Node.js
-- **Frontend:** React, Next.js
-- **Data & tooling:** PostgreSQL, MongoDB, Docker, Git, GitHub Actions
+- **Frontend:** React, Next.js, Vite
+- **Data and tooling:** PostgreSQL, MongoDB, Docker, Git, GitHub Actions
 
-## Engineering principles
+## Engineering approach
 
-- Prefer reproducible setup, typed interfaces, and automated checks.
-- Design for accessibility and understandable user workflows.
-- Keep credentials, personal data, and confidential work out of public repositories.
-- Document limitations and distinguish implemented functionality from planned work.
-- Make changes reviewable and maintainable.
+- Build for usability, accessibility, and clear user feedback.
+- Prefer typed interfaces, reproducible setup, and automated checks.
+- Minimise sensitive-data collection and keep secrets out of source control.
+- Document what is implemented, what is experimental, and what remains on the roadmap.
+- Keep changes small enough to review and test.
 
-## Open source
+## Open-source interests
 
-I am building a consistent contribution practice in applied AI, Python, accessibility, and developer tooling. I welcome focused issues, documentation improvements, and constructive code review.
-
-For setup instructions, contribution guidance, project status, and security reporting, see the documentation in each repository.
+I am developing a consistent open-source contribution practice around applied AI, accessibility, Python, and developer tooling. I welcome constructive feedback, reproducible bug reports, and focused contributions.
 
 ---
 
-*These projects are at different stages of maturity. Descriptions reflect current implementation; not every project is production-ready or independently licensed for reuse.*
+*Project descriptions reflect the repositories' current documented scope. These projects are at different maturity levels; prototypes should not be mistaken for production systems.*
