@@ -20,11 +20,12 @@ Mindscribe is an early-stage browser application exploring accessible, user-cont
 
 - Phrase board with editable message composition.
 - Browser speech synthesis for reading messages aloud.
-- Local note management with defensive storage parsing and regression tests.
-- Local image preview with file validation; no image interpretation or upload.
-- TypeScript/build checks, automated regression tests, CodeQL analysis, and Dependabot updates.
+- Local note management with guarded browser-storage access and defensive parsing.
+- Local image preview with tested MIME/size validation; no image interpretation or upload.
+- 15 Node.js regression tests across note parsing, storage failure handling, and image metadata validation.
+- TypeScript/build checks, CI, CodeQL analysis, and Dependabot updates.
 
-**Current scope matters:** Mindscribe does not decode EEG signals or thoughts, detect emotions, provide medical advice, or contact emergency services. Notes are stored in browser `localStorage`; they are not encrypted or synchronised. See the project README for setup, limitations, and roadmap.
+**Current scope matters:** Mindscribe does not decode EEG signals or thoughts, detect emotions, provide medical advice, or contact emergency services. Notes are stored in browser `localStorage`; they are not encrypted or synchronised. See the [project README](https://github.com/Harsha05-17/Mindscribe#readme) and [architecture/data-boundary documentation](https://github.com/Harsha05-17/Mindscribe/blob/main/docs/ARCHITECTURE.md) for setup, limitations, tests, and roadmap.
 
 ## Selected projects
 
