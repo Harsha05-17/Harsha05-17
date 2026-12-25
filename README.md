@@ -12,7 +12,7 @@ I build practical software across applied AI, accessible technology, and full-st
 
 - Building accessible user workflows with React and TypeScript.
 - Exploring applied AI, computer vision, LLM applications, retrieval, and evaluation.
-- Improving software quality through type-checking, CI, accessibility, and maintainable documentation.
+- Improving software quality through type-checking, CI, security analysis, accessibility, and maintainable documentation.
 - Keeping prototypes explicit about data handling, limitations, and what is—and is not—implemented.
 
 ## Featured project
@@ -20,16 +20,17 @@ I build practical software across applied AI, accessible technology, and full-st
 ### [Mindscribe — accessible communication prototype](https://github.com/Harsha05-17/Mindscribe)
 
 [![Mindscribe CI](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml)
+[![Mindscribe CodeQL](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/codeql.yml)
 
 A browser-based communication prototype focused on accessible phrase selection and message composition.
 
 - Quick-phrase board with editable messages.
-- Browser speech synthesis for reading composed messages aloud.
-- Saved notes stored locally in the current browser.
+- Browser speech synthesis for reading composed messages.
+- Saved notes stored locally in the current browser, with edit and delete controls.
 - Local image preview with file-size and file-type limits.
-- Automated GitHub Actions build and TypeScript validation.
+- Automated TypeScript/build CI, scheduled CodeQL analysis, and Dependabot update checks.
 
-**Scope and privacy:** this repository does not currently implement EEG decoding, thought recognition, emotion detection, medical analysis, or emergency messaging. Notes remain in browser local storage; they are not encrypted or synchronized.
+**Scope and privacy:** this repository does not currently implement EEG decoding, thought recognition, emotion detection, medical analysis, or emergency messaging. Notes remain in browser local storage; they are not encrypted or synchronized. The project has no open-source licence yet because the rights holders' permission has not been confirmed.
 
 ## Selected work
 
