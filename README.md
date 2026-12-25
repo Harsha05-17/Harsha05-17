@@ -1,59 +1,47 @@
 # Harshini B
 
-**AI & Data Science Graduate (2026) · Applied AI · Software Engineering**
+**Applied AI Engineer · AI & Data Science Graduate (2026)**
 
-I build practical software and explore how machine learning and thoughtful engineering can solve real-world problems. My interests include applied ML, computer vision, LLM-powered applications, retrieval systems, accessible technology, and developer tooling.
+I build practical software at the intersection of applied AI, accessible technology, and full-stack engineering. My work spans machine-learning experiments, computer-vision prototypes, LLM application concepts, and user-facing products.
 
 [Portfolio](https://harshini-portfoliotech.vercel.app) · [LinkedIn](https://www.linkedin.com/in/harshini-b-95a08b28b) · [GitHub](https://github.com/Harsha05-17)
 
 ---
 
-## Engineering focus
+## Engineering interests
 
-| Area | Focus |
+- **Applied AI:** Python, machine learning, deep learning, computer vision
+- **LLM systems:** retrieval-augmented generation (RAG), embeddings, retrieval, evaluation, tool use
+- **Backend engineering:** FastAPI, Flask, REST APIs, Node.js
+- **Frontend engineering:** React, Next.js, TypeScript, JavaScript
+- **Data & infrastructure:** PostgreSQL, MongoDB, SQL, Docker, GitHub Actions
+
+I care about engineering fundamentals: reproducible setup, clear interfaces, useful tests, secure defaults, maintainable code, and honest documentation.
+
+## Selected work
+
+| Project | What it demonstrates |
 |---|---|
-| Applied AI | Python, machine learning, deep learning, computer vision |
-| LLM applications | RAG concepts, embeddings, retrieval, prompt design, evaluation |
-| Backend | FastAPI, Flask, REST APIs, Node.js |
-| Frontend | React, Next.js, TypeScript, JavaScript |
-| Engineering practice | Git, GitHub Actions, Docker, SQL, PostgreSQL, MongoDB |
+| [Mindscribe](https://github.com/Harsha05-17/Mindscribe) | Early-stage accessible communication prototype with a phrase board, editable messages, browser speech synthesis, local notes, and image preview. No EEG decoding or medical claims. |
+| [Faculty Module](https://github.com/Harsha05-17/faculty_module) | Faculty lifecycle dashboard prototype using Next.js, React, TypeScript, and a minimal Flask API example. |
+| [Verse Hub](https://github.com/Harsha05-17/verse-hub-main) | React and TypeScript application prototype with synthetic demonstration data. |
+| [Portfolio](https://github.com/Harsha05-17/portfolio) | Personal portfolio website and project showcase. |
+| [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment) | Technical learning notes covering cloud fundamentals, IAM/RBAC, prompt engineering, and AI compliance. |
 
-I value systems that are reproducible, testable, maintainable, secure, and clearly documented.
+## Engineering principles
 
-## Selected projects
-
-### [Mindscribe](https://github.com/Harsha05-17/Mindscribe)
-An early-stage assistive-communication project exploring accessible interaction concepts. The current public implementation is a React, TypeScript, and Vite frontend scaffold; it does not yet implement a validated EEG acquisition or thought-to-text pipeline.
-
-[![Mindscribe CI](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml/badge.svg)](https://github.com/Harsha05-17/Mindscribe/actions/workflows/ci.yml)
-
-### [Faculty Module](https://github.com/Harsha05-17/faculty_module)
-A faculty-management web application prototype with a Next.js frontend and a minimal Flask API example. Dashboard metrics are demonstration data, not live institutional records.
-
-### [Verse Hub](https://github.com/Harsha05-17/verse-hub-main)
-A React and TypeScript application prototype. The repository includes a synthetic SQLite demo database; it is not intended for real personal or institutional data.
-
-### [Portfolio](https://github.com/Harsha05-17/portfolio)
-My personal portfolio website and project showcase.
-
-### [Cloud & AI Assignment](https://github.com/Harsha05-17/Cloud-AI-Assignment)
-A learning repository containing notes and assignments on cloud fundamentals, access control, prompt engineering, LLM compliance, and frontend/API concepts.
-
-## How I approach engineering
-
-- Make setup and development workflows reproducible.
-- Keep changes focused, reviewable, and documented.
-- Add automated checks where they match the actual project.
-- State assumptions, limitations, and project maturity honestly.
-- Protect user privacy and keep credentials and sensitive data out of source control.
-- Prefer useful, maintainable software over inflated feature lists.
+- Build for clarity, accessibility, and real user workflows.
+- Keep credentials, personal data, and confidential information out of source control.
+- Prefer automated checks and reproducible development environments.
+- Document limitations and distinguish working features from planned research.
+- Make changes small enough to review and maintain.
 
 ## Open-source
 
-I am actively improving the quality and maintainability of my personal projects and building a consistent contribution practice in applied AI, Python, accessible technology, and developer tooling.
+I am developing a consistent open-source contribution practice in Python, applied AI, accessibility, and developer tooling. I welcome focused issues, documentation improvements, and constructive code review.
 
-I welcome constructive feedback, reproducible bug reports, documentation improvements, and focused pull requests. Please read each repository's contribution guide before proposing a change.
+For project-specific setup, status, contribution rules, and security reporting, use the documentation in each repository.
 
 ---
 
-*Project maturity varies. Refer to each repository for its current implementation, setup instructions, security notes, and known limitations.*
+*The repositories above are at different maturity levels. Their READMEs describe current implementation and known limitations; not every project is production-ready or independently licensed for reuse.*
