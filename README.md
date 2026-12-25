@@ -17,10 +17,9 @@ I build practical software across applied AI, accessible technology, and full-st
 
 An early-stage browser application exploring user-controlled assistive communication, with local speech controls and explicit data boundaries.
 
-- Editable phrase-board composition, browser speech synthesis, and configurable speech rate/pitch.
+- Editable phrase-board composition and browser speech synthesis with configurable rate/pitch.
 - Local notes and speech preferences with defensive parsing and guarded browser-storage access.
 - Local image preview with MIME-type and file-size validation.
-- Adjustable speech rate and pitch, persisted locally with defensive parsing and safe defaults.
 - 20 Node.js regression tests covering storage, parsing, image metadata, and speech-preference persistence.
 - CI, dependency auditing, and CodeQL workflows.
 
